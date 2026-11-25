@@ -93,7 +93,7 @@
 - Seules les demandes acceptées comptent dans la capacité d'une sortie.
 - Une demande a trois statuts : « En attente », « Acceptée » et « Refusée ». Après un refus, le membre ne peut pas refaire une demande pour la même sortie.
 - Turisty ne propose pas de programme qui dépasse le budget du membre.
-- Correspondance avec le modèle de données : Lieu = Attraction, Membre = Compte, Programme = program, Étape = Etape. L'organisateur n'est pas un rôle stocké : c'est le membre qui a créé la sortie.
+- Correspondance avec le modèle de données : Lieu = Attraction, Membre = Compte, Programme = programme, Étape = Etape. L'organisateur n'est pas un rôle stocké : c'est le membre qui a créé la sortie.
 
 ---
 
