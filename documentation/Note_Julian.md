@@ -1,6 +1,5 @@
 # Turisty, Soumission 3 : note sur les diagrammes d'interaction
 
-Membre 2, équipe The Avengers
 
 Livrables : 03_Sequence_Diagram_1, 04_Sequence_Diagram_2 et 05_Communication_Diagram.
 

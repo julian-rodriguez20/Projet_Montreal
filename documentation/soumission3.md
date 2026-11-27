@@ -28,6 +28,7 @@
 ![Diagramme de Communication](./diagrammes/Communication_Diagram.drawio.png)
 ![Diagramme de Sequence 1](./diagrammes/Sequence_Diagram1.drawio.png)
 ![Diagramme de Sequence 2](./diagrammes/Sequence_Diagram2.drawio.png)
+[Justification ](./documentation/Note_Julian.md)
 
 
 
