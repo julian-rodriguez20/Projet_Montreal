@@ -19,3 +19,12 @@
 
 [Justification et normalisation](./documentation/Note_sara.md)
 
+### State Diagram ET Wireframes
+
+![State Diagram](./diagrammes/state_diagram)
+
+![wireframes](./diagrammes/wireframes)
+
+
+
+

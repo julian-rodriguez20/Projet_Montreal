@@ -2,14 +2,14 @@
 
 ## 1 Ce que représente notre travail
 
-On a repris le SRS v0.2, les cas UC-02, UC-05 et UC-08 et notre ERD de la soumission 2. On propose une version plus précise des données et des classes pour que les autres membres puissent utiliser les mêmes noms dans leurs diagrammes.
+j'ai repris le SRS v0.2, les cas UC-02, UC-05 et UC-08 et notre ERD de la soumission 2. je propose une version plus précise des données et des classes pour que les autres membres puissent utiliser les mêmes noms dans leurs diagrammes.
 
 L’ERD conserve les faits à enregistrer. Dans le diagramme de classes, on ajoute les responsabilités et les opérations. 
 
 
 ## 2 Les classes et leurs responsabilités
 
-Compte identifie le membre et permet de vérifier son rôle. L’organisateur est un compte qui organise une sortie. On n’a donc pas créé une classe Organisateur ni un héritage qui changerait selon la sortie.
+Compte identifie le membre et permet de vérifier son rôle. L’organisateur est un compte qui organise une sortie. j'ai donc pas créé une classe Organisateur ni un héritage qui changerait selon la sortie.
 
 Attraction représente un lieu du catalogue, y compris une activité, un restaurant ou un hébergement. Catalogue regroupe l’accès aux lieux, permet la recherche sans compte et porte les actions de gestion du catalogue. Il s’agit d’une classe logicielle, pas d’une table supplémentaire.
 
@@ -63,9 +63,9 @@ On peut ajouter un lieu sans créer une sortie ni un programme. Supprimer une é
 
 ## 6 Notre exemple de diagramme d’objets
 
- Sara organise une sortie du 10 décembre avec une place. Camille et Julian ont chacun envoyé une demande avant que cette place soit attribuée.
+ Sara organise une sortie du 10 décembre avec une place. Massyl et Julian ont chacun envoyé une demande avant que cette place soit attribuée.
 
-La demande de Massyl est Acceptée. Quand Alex tente d’accepter celle de Julian, le système calcule zéro place disponible. La demande de Julian reste En attente. On ne confirme pas sa participation.
+La demande de Massyl est Acceptée. Quand Sara tente d’accepter celle de Julian, le système calcule zéro place disponible. La demande de Julian reste En attente. On ne confirme pas sa participation.
 
 
 
