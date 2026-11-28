@@ -15,13 +15,17 @@
 ![Diagramme d’objets](./diagrammes/Object_Diagram.png)
 
 
-[Justification et normalisation](./documentation/Note_sara.md)
+[Justification et normalisation](./Note_sara.md)
 
 ### State Diagram ET Wireframes(Massyl)
 
-![State Diagram](./diagrammes/state_diagram)
+![State Diagram](./diagrammes/state_diagram/us8_state_diagram.png)
 
-![wireframes](./diagrammes/wireframes)
+![Wireframe : aperçu d’une attraction](./diagrammes/wireframes/desktop_attraction_info.jpg)
+
+![Wireframe : messagerie de groupe](./diagrammes/wireframes/desktop_group_dm.jpg)
+
+![Wireframes mobiles](./diagrammes/wireframes/mobile_all_views.jpg)
 
 ### Diagramme de Communication et de Sequence(Julian)
 
@@ -29,7 +33,14 @@
 ![Diagramme de Sequence 1](./diagrammes/Sequence_Diagram1.drawio.png)
 ![Diagramme de Sequence 2](./diagrammes/Sequence_Diagram2.drawio.png)
 
+### Notes des membres et livrables d’analyse
 
+- [Note de Julian](./Note_Julian.md)
+- [Description du diagramme d’états](./diagrammes/state_diagram/descriptionMassyl.md)
+- [Description des wireframes](./diagrammes/wireframes/description.md)
+- [Matrice de traçabilité](./Matrice_tracabilite.md)
+- [Backlog final](./Backlog_final.md)
+- [Dossier final (PDF)](./Dossier_final_Turisty.pdf)
 
 
 
